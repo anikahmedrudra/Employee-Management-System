@@ -1,0 +1,10 @@
+1,1105,Anik,HR Manager,52000.0
+1,1124,Ratul,Employee Relations Manager,37000.0
+2,2169,Atiq,Marketing Director,48000.0
+2,2256,Shantu,Social Media Manager,29000.0
+3,3287,Moin,Sales Manager,44000.0
+3,3313,Himel,Account Executive,31000.0
+4,4036,Tahmid,Product Manager,38000.0
+4,4464,Ishmum,UX/UI Designer,34000.0
+5,5473,Rafiq,Customer Support Manager,33000.0
+5,5957,Shamim,Help Desk Representative,29000.0
